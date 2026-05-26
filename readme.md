@@ -54,17 +54,19 @@ DEEPSEEK_API_KEY=your_api_key_here
 
 ## 项目结构
 
+```text
 rust-voice-assistant/
 ├── src/
 │ ├── main.rs
 │ ├── stt.rs
-│ ├── llm.rs
+│ └── llm.rs
 │
 ├── speech_to_text.py
 ├── audio.mp3
 ├── .env
 ├── Cargo.toml
 └── README.md
+```
 
 ---
 
